@@ -2,7 +2,7 @@ package javaAssignment;
 
 import java.util.Scanner;
 
-public class FirstAssignment {
+public class Program {
 
     /**
      * Display the numbers  from 10 To 1.
